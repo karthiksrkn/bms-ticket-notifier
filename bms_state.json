@@ -1,5 +1,54 @@
 {
-  "shows": {},
+  "shows": {
+    "PVES|37640|20261217|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "04:50 PM",
+      "date": "20261217",
+      "cat": "ELITE",
+      "price": "210.98",
+      "status": "1"
+    },
+    "PVES|37640|20261217|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "04:50 PM",
+      "date": "20261217",
+      "cat": "BUDGET",
+      "price": "61.74",
+      "status": "1"
+    },
+    "PVES|37641|20261217|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "08:10 PM",
+      "date": "20261217",
+      "cat": "ELITE",
+      "price": "210.98",
+      "status": "0"
+    },
+    "PVES|37641|20261217|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "08:10 PM",
+      "date": "20261217",
+      "cat": "BUDGET",
+      "price": "61.74",
+      "status": "1"
+    },
+    "PVES|37642|20261217|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "11:30 PM",
+      "date": "20261217",
+      "cat": "ELITE",
+      "price": "210.98",
+      "status": "0"
+    },
+    "PVES|37642|20261217|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "11:30 PM",
+      "date": "20261217",
+      "cat": "BUDGET",
+      "price": "61.74",
+      "status": "1"
+    }
+  },
   "dates": {
     "20261217": "BOOKABLE",
     "20261218": "AVAILABLE",
