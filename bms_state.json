@@ -1,425 +1,168 @@
 {
   "shows": {
-    "PVES|37703|20261217|ELITE": {
-      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-      "time": "04:40 PM",
-      "date": "20261217",
-      "cat": "ELITE",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PVES|37703|20261217|BUDGET": {
-      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-      "time": "04:40 PM",
-      "date": "20261217",
-      "cat": "BUDGET",
-      "price": "61.74",
-      "status": "3"
-    },
-    "PVES|37640|20261217|ELITE": {
-      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-      "time": "04:50 PM",
-      "date": "20261217",
-      "cat": "ELITE",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PVES|37640|20261217|BUDGET": {
-      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-      "time": "04:50 PM",
-      "date": "20261217",
-      "cat": "BUDGET",
-      "price": "61.74",
-      "status": "1"
-    },
-    "PVES|37641|20261217|ELITE": {
-      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-      "time": "08:10 PM",
-      "date": "20261217",
-      "cat": "ELITE",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PVES|37641|20261217|BUDGET": {
-      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-      "time": "08:10 PM",
-      "date": "20261217",
-      "cat": "BUDGET",
-      "price": "61.74",
-      "status": "1"
-    },
-    "PVES|37704|20261217|ELITE": {
-      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-      "time": "08:10 PM",
-      "date": "20261217",
-      "cat": "ELITE",
-      "price": "210.98",
-      "status": "0"
-    },
-    "PVES|37704|20261217|BUDGET": {
-      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-      "time": "08:10 PM",
-      "date": "20261217",
-      "cat": "BUDGET",
-      "price": "61.74",
-      "status": "3"
-    },
-    "PVES|37642|20261217|ELITE": {
-      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-      "time": "11:30 PM",
-      "date": "20261217",
-      "cat": "ELITE",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PVES|37642|20261217|BUDGET": {
-      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-      "time": "11:30 PM",
-      "date": "20261217",
-      "cat": "BUDGET",
-      "price": "61.74",
-      "status": "1"
-    },
-    "PVES|37705|20261217|ELITE": {
-      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-      "time": "11:35 PM",
-      "date": "20261217",
-      "cat": "ELITE",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PVES|37705|20261217|BUDGET": {
-      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-      "time": "11:35 PM",
-      "date": "20261217",
-      "cat": "BUDGET",
-      "price": "61.74",
-      "status": "3"
-    },
-    "PVHR|47795|20261217|PRIME": {
+    "PVHR|47929|20261218|PRIME": {
       "venue": "PVR: Heritage RSL ECR, Chennai",
-      "time": "04:25 PM",
-      "date": "20261217",
+      "time": "11:45 AM",
+      "date": "20261218",
       "cat": "PRIME",
       "price": "210.98",
-      "status": "2"
+      "status": "3"
     },
-    "PVHR|47795|20261217|CLASSIC": {
+    "PVHR|47929|20261218|CLASSIC": {
       "venue": "PVR: Heritage RSL ECR, Chennai",
-      "time": "04:25 PM",
-      "date": "20261217",
+      "time": "11:45 AM",
+      "date": "20261218",
       "cat": "CLASSIC",
       "price": "61.74",
       "status": "3"
     },
-    "PVHR|47811|20261217|PRIME": {
+    "PVHR|47849|20261218|PRIME": {
       "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "04:10 PM",
+      "date": "20261218",
+      "cat": "PRIME",
+      "price": "210.98",
+      "status": "2"
+    },
+    "PVHR|47849|20261218|CLASSIC": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "04:10 PM",
+      "date": "20261218",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVHR|47930|20261218|PRIME": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "06:35 PM",
+      "date": "20261218",
+      "cat": "PRIME",
+      "price": "210.98",
+      "status": "3"
+    },
+    "PVHR|47930|20261218|CLASSIC": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "06:35 PM",
+      "date": "20261218",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVHR|47851|20261218|PRIME": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "10:45 PM",
+      "date": "20261218",
+      "cat": "PRIME",
+      "price": "210.98",
+      "status": "2"
+    },
+    "PVHR|47851|20261218|CLASSIC": {
+      "venue": "PVR: Heritage RSL ECR, Chennai",
+      "time": "10:45 PM",
+      "date": "20261218",
+      "cat": "CLASSIC",
+      "price": "61.74",
+      "status": "3"
+    },
+    "PVES|37673|20261218|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
       "time": "04:35 PM",
-      "date": "20261217",
-      "cat": "PRIME",
+      "date": "20261218",
+      "cat": "ELITE",
       "price": "210.98",
-      "status": "2"
+      "status": "1"
     },
-    "PVHR|47811|20261217|CLASSIC": {
-      "venue": "PVR: Heritage RSL ECR, Chennai",
+    "PVES|37673|20261218|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
       "time": "04:35 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "61.74",
-      "status": "3"
-    },
-    "PVHR|47796|20261217|PRIME": {
-      "venue": "PVR: Heritage RSL ECR, Chennai",
-      "time": "07:50 PM",
-      "date": "20261217",
-      "cat": "PRIME",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PVHR|47796|20261217|CLASSIC": {
-      "venue": "PVR: Heritage RSL ECR, Chennai",
-      "time": "07:50 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "61.74",
-      "status": "2"
-    },
-    "PVHR|47812|20261217|PRIME": {
-      "venue": "PVR: Heritage RSL ECR, Chennai",
-      "time": "08:00 PM",
-      "date": "20261217",
-      "cat": "PRIME",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PVHR|47812|20261217|CLASSIC": {
-      "venue": "PVR: Heritage RSL ECR, Chennai",
-      "time": "08:00 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "61.74",
-      "status": "3"
-    },
-    "PVHR|47797|20261217|PRIME": {
-      "venue": "PVR: Heritage RSL ECR, Chennai",
-      "time": "11:15 PM",
-      "date": "20261217",
-      "cat": "PRIME",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PVHR|47797|20261217|CLASSIC": {
-      "venue": "PVR: Heritage RSL ECR, Chennai",
-      "time": "11:15 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "61.74",
-      "status": "3"
-    },
-    "PVHR|47908|20261217|PRIME": {
-      "venue": "PVR: Heritage RSL ECR, Chennai",
-      "time": "11:25 PM",
-      "date": "20261217",
-      "cat": "PRIME",
-      "price": "210.98",
-      "status": "2"
-    },
-    "PVHR|47908|20261217|CLASSIC": {
-      "venue": "PVR: Heritage RSL ECR, Chennai",
-      "time": "11:25 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "61.74",
-      "status": "3"
-    },
-    "PVSR|30714|20261217|ELITE": {
-      "venue": "PVR: Sathyam, Royapettah",
-      "time": "04:45 PM",
-      "date": "20261217",
-      "cat": "ELITE",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PVSR|30714|20261217|BUDGET": {
-      "venue": "PVR: Sathyam, Royapettah",
-      "time": "04:45 PM",
-      "date": "20261217",
+      "date": "20261218",
       "cat": "BUDGET",
       "price": "61.74",
-      "status": "3"
+      "status": "2"
     },
-    "PVSR|30715|20261217|ELITE": {
-      "venue": "PVR: Sathyam, Royapettah",
+    "PVES|37668|20261218|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
       "time": "08:10 PM",
-      "date": "20261217",
+      "date": "20261218",
       "cat": "ELITE",
       "price": "210.98",
-      "status": "1"
+      "status": "0"
     },
-    "PVSR|30715|20261217|BUDGET": {
-      "venue": "PVR: Sathyam, Royapettah",
+    "PVES|37668|20261218|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
       "time": "08:10 PM",
-      "date": "20261217",
-      "cat": "BUDGET",
-      "price": "61.74",
-      "status": "3"
-    },
-    "PVSR|30710|20261217|ELITE": {
-      "venue": "PVR: Sathyam, Royapettah",
-      "time": "10:30 PM",
-      "date": "20261217",
-      "cat": "ELITE",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PVSR|30710|20261217|BUDGET": {
-      "venue": "PVR: Sathyam, Royapettah",
-      "time": "10:30 PM",
-      "date": "20261217",
-      "cat": "BUDGET",
-      "price": "61.74",
-      "status": "3"
-    },
-    "PVSR|30716|20261217|ELITE": {
-      "venue": "PVR: Sathyam, Royapettah",
-      "time": "11:35 PM",
-      "date": "20261217",
-      "cat": "ELITE",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PVSR|30716|20261217|BUDGET": {
-      "venue": "PVR: Sathyam, Royapettah",
-      "time": "11:35 PM",
-      "date": "20261217",
-      "cat": "BUDGET",
-      "price": "61.74",
-      "status": "3"
-    },
-    "PBRM|27405|20261217|ELITE": {
-      "venue": "PVR: Perambur, Spectrum Mall",
-      "time": "04:25 PM",
-      "date": "20261217",
-      "cat": "ELITE",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PBRM|27405|20261217|BUDGET": {
-      "venue": "PVR: Perambur, Spectrum Mall",
-      "time": "04:25 PM",
-      "date": "20261217",
+      "date": "20261218",
       "cat": "BUDGET",
       "price": "61.74",
       "status": "1"
     },
-    "PBRM|27406|20261217|ELITE": {
-      "venue": "PVR: Perambur, Spectrum Mall",
-      "time": "07:50 PM",
-      "date": "20261217",
+    "PVES|37674|20261218|ELITE": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "11:25 PM",
+      "date": "20261218",
       "cat": "ELITE",
       "price": "210.98",
       "status": "1"
     },
-    "PBRM|27406|20261217|BUDGET": {
-      "venue": "PVR: Perambur, Spectrum Mall",
-      "time": "07:50 PM",
-      "date": "20261217",
+    "PVES|37674|20261218|BUDGET": {
+      "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+      "time": "11:25 PM",
+      "date": "20261218",
       "cat": "BUDGET",
       "price": "61.74",
       "status": "2"
     },
-    "PBRM|27407|20261217|ELITE": {
-      "venue": "PVR: Perambur, Spectrum Mall",
-      "time": "11:15 PM",
-      "date": "20261217",
-      "cat": "ELITE",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PBRM|27407|20261217|BUDGET": {
-      "venue": "PVR: Perambur, Spectrum Mall",
-      "time": "11:15 PM",
-      "date": "20261217",
-      "cat": "BUDGET",
-      "price": "61.74",
-      "status": "3"
-    },
-    "PGRA|24967|20261217|PRIME": {
-      "venue": "PVR: Grand Galada, Pallavaram",
-      "time": "04:50 PM",
-      "date": "20261217",
-      "cat": "PRIME",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PGRA|24967|20261217|CLASSIC": {
-      "venue": "PVR: Grand Galada, Pallavaram",
-      "time": "04:50 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "61.74",
-      "status": "0"
-    },
-    "PGRA|24983|20261217|PRIME": {
-      "venue": "PVR: Grand Galada, Pallavaram",
-      "time": "08:30 PM",
-      "date": "20261217",
-      "cat": "PRIME",
-      "price": "210.98",
-      "status": "0"
-    },
-    "PGRA|24983|20261217|CLASSIC": {
-      "venue": "PVR: Grand Galada, Pallavaram",
-      "time": "08:30 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "61.74",
-      "status": "1"
-    },
-    "PGRA|24969|20261217|PRIME": {
-      "venue": "PVR: Grand Galada, Pallavaram",
+    "PCAN|50105|20261218|PRIME": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
       "time": "11:20 PM",
-      "date": "20261217",
+      "date": "20261218",
       "cat": "PRIME",
       "price": "210.98",
-      "status": "0"
+      "status": "2"
     },
-    "PGRA|24969|20261217|CLASSIC": {
-      "venue": "PVR: Grand Galada, Pallavaram",
+    "PCAN|50105|20261218|CLASSIC": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
       "time": "11:20 PM",
-      "date": "20261217",
+      "date": "20261218",
       "cat": "CLASSIC",
       "price": "61.74",
-      "status": "2"
+      "status": "3"
     },
-    "PGMV|24716|20261217|PRIME": {
-      "venue": "PVR: Grand Mall, Velachery",
-      "time": "04:30 PM",
-      "date": "20261217",
+    "PGRA|25037|20261218|PRIME": {
+      "venue": "PVR: Grand Galada, Pallavaram",
+      "time": "05:05 PM",
+      "date": "20261218",
       "cat": "PRIME",
       "price": "210.98",
-      "status": "1"
+      "status": "3"
     },
-    "PGMV|24716|20261217|CLASSIC": {
-      "venue": "PVR: Grand Mall, Velachery",
-      "time": "04:30 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "66.74",
-      "status": "1"
-    },
-    "PGMV|24718|20261217|PRIME": {
-      "venue": "PVR: Grand Mall, Velachery",
-      "time": "11:15 PM",
-      "date": "20261217",
-      "cat": "PRIME",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PGMV|24718|20261217|CLASSIC": {
-      "venue": "PVR: Grand Mall, Velachery",
-      "time": "11:15 PM",
-      "date": "20261217",
+    "PGRA|25037|20261218|CLASSIC": {
+      "venue": "PVR: Grand Galada, Pallavaram",
+      "time": "05:05 PM",
+      "date": "20261218",
       "cat": "CLASSIC",
       "price": "61.74",
-      "status": "1"
+      "status": "3"
     },
-    "PABC|24061|20261217|PRIME": {
-      "venue": "PVR: Aerohub, Chennai",
-      "time": "04:25 PM",
-      "date": "20261217",
+    "PGRA|25038|20261218|PRIME": {
+      "venue": "PVR: Grand Galada, Pallavaram",
+      "time": "11:55 PM",
+      "date": "20261218",
       "cat": "PRIME",
       "price": "210.98",
-      "status": "0"
+      "status": "3"
     },
-    "PABC|24061|20261217|CLASSIC": {
-      "venue": "PVR: Aerohub, Chennai",
-      "time": "04:25 PM",
-      "date": "20261217",
+    "PGRA|25038|20261218|CLASSIC": {
+      "venue": "PVR: Grand Galada, Pallavaram",
+      "time": "11:55 PM",
+      "date": "20261218",
       "cat": "CLASSIC",
       "price": "61.74",
-      "status": "2"
-    },
-    "PABC|24075|20261217|PRIME": {
-      "venue": "PVR: Aerohub, Chennai",
-      "time": "11:35 PM",
-      "date": "20261217",
-      "cat": "PRIME",
-      "price": "210.98",
-      "status": "1"
-    },
-    "PABC|24075|20261217|CLASSIC": {
-      "venue": "PVR: Aerohub, Chennai",
-      "time": "11:35 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "61.74",
-      "status": "2"
+      "status": "3"
     }
   },
   "dates": {
-    "20261217": "BOOKABLE",
-    "20261218": "AVAILABLE",
+    "20261218": "BOOKABLE",
     "20261219": "AVAILABLE",
     "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
